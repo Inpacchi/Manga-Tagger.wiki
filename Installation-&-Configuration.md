@@ -23,7 +23,9 @@
 4. Change the two highlighted boxes as shown below
     * C:\
     * Free Manga Downloader
-![](wiki/images/fmd1)
+
+![](https://github.com/Inpacchi/Manga-Tagger/blob/main/wiki/images/fmd1.PNG)
+
 5. Go to FMD folder (it should be at C:\Free Manga Downloader if you followed steps 3 and 4) and double-click on fmd.exe to open Free Manga Downloader
 6. A prompt should appear for module updates; click **Yes**. At some point another prompt should appear asking you to restart the application. This can take anywhere from a few seconds to a couple minutes. Click **Yes** to this prompt as well.
 7. Go to the **Options** tab, then to **Save  to**
@@ -31,7 +33,9 @@
     * The **Choose the default download path** can be whatever you choose. If you're not sure, I recommend setting it to **C:\Downloads**
     * The **Save downloaded chapters as** option <ins>**MUST**</ins> be set to **CBZ**, otherwise Manga Tagger will not work. Unfortunately, this setting cannot be set automatically, so it needs to be changed upon the initial setup of FMD.
     * The highlighted settings are **controlled by Manga Tagger**. You should not adjust these, as renaming will be handled entirely by Manga Tagger and these values will be set upon running Manga Tagger.
-![](wiki/images/fmd2)
+
+<img src="https://github.com/Inpacchi/Manga-Tagger/blob/main/wiki/images/fmd2.PNG" width="800">
+
 9. Change the other settings as you see fit. Recommended FMD settings vary based on computer and personal preference, but another wiki page will be created to go over these settings.
 
 ### Installing Python
@@ -84,7 +88,9 @@ db.createUser({
 4. Change the two highlighted boxes as shown below
     * C:\
     * Manga Tagger
-![](wiki/images/mangatagger)
+
+![](https://github.com/Inpacchi/Manga-Tagger/blob/main/wiki/images/mangatagger.PNG)
+
 5. In Windows, search for "Command Prompt", right-click and select **Run as administrator**
     * If prompted for administrator access to perform this action, allow it
 6. Run the following commands:
