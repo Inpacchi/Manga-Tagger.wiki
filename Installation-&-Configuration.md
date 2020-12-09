@@ -31,12 +31,12 @@
     * The **Choose the default download path** can be whatever you choose. If you're not sure, I recommend setting it to **C:\Downloads**
     * The **Save downloaded chapters as** option <ins>**MUST**</ins> be set to **CBZ**, otherwise Manga Tagger will not work. Unfortunately, this setting cannot be set automatically, so it needs to be changed upon the initial setup of FMD.
     * The highlighted settings are **controlled by Manga Tagger**. You should not adjust these, as renaming will be handled entirely by Manga Tagger and these values will be set upon running Manga Tagger.
+![](wiki/images/fmd2)
 9. Change the other settings as you see fit. Recommended FMD settings vary based on computer and personal preference, but another wiki page will be created to go over these settings.
 
 ### Installing Python
 1. Download the latest version of Python 3
 2. Open the installer and select **Add Python 3.9 to PATH**
-![](wiki/images/python1.png)
 3. Click **Install Now**
 4. Once you reach the "Setup was successful" screen, make sure to click on **Disable path length limit**
 
@@ -51,16 +51,12 @@
 ### Configuring Database
 1. Open MongoDB Compass
 2. Click on "Fill in connection fields individually"
-![](wiki/images/mongodb1)
 3. Don't change any of the settings; just click on "Connect"
-![](wiki/images/mongodb2)
 4. Click on "Create Database"
-![](wiki/images/mongodb3)
 5. Fill in the fields as follows, then click "Create Database":
     * Database Name: manga_tagger
     * Collection Name: manga_metadata
-![](wiki/images/mongodb4)
-6. Click on "> _MongoSH Beta" in the lower left corner
+6. Click on **> _MongoSH Beta** in the lower left corner
 7. Run the following commands:
 ```
 use admin
@@ -73,7 +69,6 @@ db.createUser({
   ]
 })
 ```
-![](wiki/images/mongodb5)
 
 ### Installing NSSM
 1. Download the latest release for NSSM
@@ -89,7 +84,7 @@ db.createUser({
 4. Change the two highlighted boxes as shown below
     * C:\
     * Manga Tagger
-![](wiki/images/mangatagger1)
+![](wiki/images/mangatagger)
 5. In Windows, search for "Command Prompt", right-click and select **Run as administrator**
     * If prompted for administrator access to perform this action, allow it
 6. Run the following commands:
