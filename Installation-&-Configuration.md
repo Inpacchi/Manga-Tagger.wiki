@@ -32,12 +32,12 @@
 8. Change the settings circled in red, then click **Apply**:
     * The **Choose the default download path** can be whatever you choose. If you're not sure, I recommend setting it to **C:\Downloads**
     * The **Save downloaded chapters as** option <ins>**MUST**</ins> be set to **CBZ**, otherwise Manga Tagger will not work. Unfortunately, this setting cannot be set automatically, so it needs to be changed upon the initial setup of FMD.
-    * The highlighted settings are **controlled by Manga Tagger**. You should not adjust these, as renaming will be handled entirely by Manga Tagger and these values will be set upon running Manga Tagger.
-9. **IMPORTANT STEP**: Close Free Manga Downloader, otherwise Manga Tagger will not properly change the necessary settings when we install below. 
+    * The highlighted settings are **controlled by Manga Tagger**. You should not adjust these, as renaming will be handled entirely by Manga Tagger and these values will be set upon running Manga Tagger. 
 
 <img src="https://github.com/Inpacchi/Manga-Tagger/blob/main/wiki/images/fmd2.PNG" width="800">
 
 9. Change the other settings as you see fit. Recommended FMD settings vary based on computer and personal preference, but another wiki page will be created to go over these settings.
+10. **IMPORTANT STEP**: Close Free Manga Downloader, otherwise Manga Tagger will not properly change the necessary settings when we install below.
 
 ### Installing Python
 1. Download the latest version of Python 3
