@@ -33,6 +33,7 @@
     * The **Choose the default download path** can be whatever you choose. If you're not sure, I recommend setting it to **C:\Downloads**
     * The **Save downloaded chapters as** option <ins>**MUST**</ins> be set to **CBZ**, otherwise Manga Tagger will not work. Unfortunately, this setting cannot be set automatically, so it needs to be changed upon the initial setup of FMD.
     * The highlighted settings are **controlled by Manga Tagger**. You should not adjust these, as renaming will be handled entirely by Manga Tagger and these values will be set upon running Manga Tagger.
+9. **IMPORTANT STEP**: Close Free Manga Downloader, otherwise Manga Tagger will not properly change the necessary settings when we install below. 
 
 <img src="https://github.com/Inpacchi/Manga-Tagger/blob/main/wiki/images/fmd2.PNG" width="800">
 
@@ -101,6 +102,7 @@ install.bat
 
 nssm start manga_tagger
 ```
+7. Start Free Manga Downloader and download away!
 
 ## Final Words
 That's it! We're all set up and configured. You can start downloading manga in FMD and Manga Tagger will automatically process and move them to the default library location of **C:\Library**. If you have any questions, comments or issues with following this guide, please [open a new discussion](https://github.com/Inpacchi/Manga-Tagger/discussions) (not an issue, as that is for application bugs and issues) and I'll help out however I can. Happy reading!
